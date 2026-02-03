@@ -1,0 +1,39 @@
+[submodule "plugins/mcp-tw-invoice"]
+	path = plugins/mcp-tw-invoice
+	url = https://github.com/simonliu-moltbot/mcp-tw-invoice.git
+[submodule "plugins/mcp-tw-weather"]
+	path = plugins/mcp-tw-weather
+	url = https://github.com/simonliu-moltbot/mcp-tw-weather.git
+[submodule "plugins/mcp-tw-stock"]
+	path = plugins/mcp-tw-stock
+	url = https://github.com/simonliu-moltbot/mcp-tw-stock.git
+[submodule "plugins/mcp-tw-job-fair"]
+	path = plugins/mcp-tw-job-fair
+	url = https://github.com/simonliu-moltbot/mcp-tw-job-fair.git
+[submodule "plugins/mcp-tw-parking"]
+	path = plugins/mcp-tw-parking
+	url = https://github.com/simonliu-moltbot/mcp-tw-parking.git
+[submodule "plugins/mcp-tw-lotto"]
+	path = plugins/mcp-tw-lotto
+	url = https://github.com/simonliu-moltbot/mcp-tw-lotto.git
+[submodule "plugins/mcp-tw-fuel"]
+	path = plugins/mcp-tw-fuel
+	url = https://github.com/simonliu-moltbot/mcp-tw-fuel.git
+[submodule "plugins/mcp-tw-highway"]
+	path = plugins/mcp-tw-highway
+	url = https://github.com/simonliu-moltbot/mcp-tw-highway.git
+[submodule "plugins/mcp-tw-calendar"]
+	path = plugins/mcp-tw-calendar
+	url = https://github.com/simonliu-moltbot/mcp-tw-calendar.git
+[submodule "plugins/mcp-tw-earthquake"]
+	path = plugins/mcp-tw-earthquake
+	url = https://github.com/simonliu-moltbot/mcp-tw-earthquake.git
+[submodule "plugins/mcp-tw-travel"]
+	path = plugins/mcp-tw-travel
+	url = https://github.com/simonliu-moltbot/mcp-tw-travel.git
+[submodule "plugins/mcp-tw-youbike"]
+	path = plugins/mcp-tw-youbike
+	url = https://github.com/simonliu-moltbot/mcp-tw-youbike.git
+[submodule "plugins/mcp-tw-reservoirs"]
+	path = plugins/mcp-tw-reservoirs
+	url = https://github.com/simonliu-moltbot/mcp-tw-reservoirs.git
