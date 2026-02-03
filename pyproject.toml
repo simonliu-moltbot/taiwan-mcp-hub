@@ -1,0 +1,20 @@
+[project]
+name = "taiwan-mcp-hub"
+version = "0.1.0"
+description = "Unified Taiwan Life MCP Hub - 13 tools in one."
+authors = [{name = "Simon's AI Bot", email = "ai@example.com"}]
+dependencies = [
+    "fastmcp>=0.4.1",
+    "httpx>=0.27.0",
+    "beautifulsoup4>=4.12.0",
+    "uvicorn>=0.29.0",
+    "python-dotenv>=1.0.0"
+]
+requires-python = ">=3.11"
+
+[tool.hatch.build.targets.wheel]
+packages = ["src"]
+
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
