@@ -6,8 +6,8 @@ PORT=8000
 sync:
 	git submodule update --init --recursive --remote
 
-build: sync
-	docker build -t $(IMAGE_NAME) .
+build:
+	docker build --no-cache -t $(IMAGE_NAME) .
 
 run:
 	docker run -p $(PORT):$(PORT) --env-file .env $(IMAGE_NAME)
